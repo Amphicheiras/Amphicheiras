@@ -2,6 +2,9 @@
 
 Below, you can find my work on:
 
-- 🎶 JUCE Audio Plugins
+- 🎶 Independent Audio Projects
+
+  - JUCE VST plugins
+  - AEC Python implementation (Algorithmic & AI)
 
 - 📚 University Projects
